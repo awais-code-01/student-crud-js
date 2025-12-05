@@ -12,6 +12,9 @@ let studentIdToFind = prompt("Enter student ID to find:");
 let foundStudent = studentData.find(student => student.id === parseInt(studentIdToFind));
 
 if (foundStudent) {
+let exit=false;
+while(!exit){
+
     const selectOption = prompt(
         "What do you want to see? (name, age, city, rollno) — or type 'exit' to quit: "
     ).toLowerCase();
@@ -35,11 +38,14 @@ if (foundStudent) {
 
         case "exit":
             console.log("Exiting...");
+            exit=true;
             break;
 
         default:
             console.log("Invalid option. Please choose (name, age, city, rollno).");
     }
+    
+}
 
 } else {
     console.log("Student not found.");

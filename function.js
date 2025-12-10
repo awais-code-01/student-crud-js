@@ -1,4 +1,4 @@
-import promptSync from 'prompt-sync';
+/*import promptSync from 'prompt-sync';
 const prompt = promptSync({ sigint: true });
 
 
@@ -36,7 +36,7 @@ console.log(studentData);*/
          console.log(studentsCity);*/
 
 
-        export function getStudentDistributionByCity(studentList) {
+        /*export function getStudentDistributionByCity(studentList) {
     // Use an object to store the counts for each city
     const cityCounts =[] ;
 

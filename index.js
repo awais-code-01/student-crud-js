@@ -1,4 +1,4 @@
-import promptSync from 'prompt-sync';
+/*import promptSync from 'prompt-sync';
 const prompt = promptSync({ sigint: true });
 
 import { generateRandomStudentData, getStudentDistributionByCity } from './function.js';
@@ -189,7 +189,7 @@ console.log(studentData);
 ////////////-----------------//////////
 //////STATISTICS *******
 ////****YOUNGEST */
-let findYoungest = prompt("if want to find youngest,then type any word or alphabet and press enter:");
+/*let findYoungest = prompt("if want to find youngest,then type any word or alphabet and press enter:");
 findYoungest = true;
 
 if (findYoungest) {
@@ -217,5 +217,8 @@ if (findOldest) {
 // How to use the function
 const distribution = getStudentDistributionByCity(studentData);
 console.log(distribution);
+
+*/
+
 
 
